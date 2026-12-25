@@ -5,7 +5,7 @@ A full-stack web application for user registration, authentication, and profile 
 ## Project Structure
 
 ```
-user_profile_management/
+user_profile_details/
 ├── client/                 # React frontend application
 │   ├── public/            # Static files
 │   └── src/               # Source files
@@ -59,8 +59,8 @@ user_profile_management/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/vishal8685864098/user_profile_management.git
-   cd user_profile_management
+   git clone https://github.com/vishal8685864098/user_profile_details.git
+   cd user_profile_details
    ```
 
 2. Install dependencies for both client and server:
